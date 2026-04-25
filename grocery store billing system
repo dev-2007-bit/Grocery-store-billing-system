@@ -1,0 +1,46 @@
+#include <iostream>
+using namespace std;
+int main()
+{
+
+    int price;
+    int item;
+    int quantity;
+    int choice = 0;
+    int total;
+    cout<<"Welcome to National Grocery Mart "<<endl;
+    while(choice!=6){
+    cout<<"Available Items:Rice-1, Bread-2, Eggs-3, Tea-4, Biscuits-5 and Exit- 6\n enter the assigned number to select item "<<endl;
+    cin>>choice;
+    switch(choice){
+        case 1:
+        cout<<"price= 50 rs/kg ";
+        cout<<"enter quantity";
+        cin>>quantity;
+        total+= quantity * 50;break;
+        case 2: cout<<"price= 45 rs/pkt";
+        cout<<"enter quantity";
+        cin>>quantity;
+        total+= quantity* 45;break;
+        case 3: cout<<"price= 150 rs/tray";
+        cout<<"enter quantity";
+        cin>>quantity;
+        total+=quantity* 150;break;
+        case 4: cout<<"price= 100 rs/kg ";
+        cout<<"enter quantity";
+        cin>>quantity;
+        total+=quantity* 100;break;
+        case 5: cout<<"price= 125 rs/pkt";
+        cout<<"enter quantity";
+        cin>>quantity;
+        total+= quantity*125; break;
+        case 6: cout<<"total bill= "<<total;break;
+        default: cout<<"invalid choice ";
+    }
+    }
+
+    
+    
+
+    return 0;
+}
